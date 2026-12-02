@@ -64,25 +64,7 @@ A graph-based analysis of blockchain transaction activity to investigate wallet 
 
 *Note: Graph connections and risk scores are indicators for further investigation, not proof of common ownership or wrongdoing.*
 
-### 4. Bitcoin Price Forecasting & Trading Strategy
-*Existing project — include if the repository and results are available*
 
-- Compare ARIMA, Prophet, and XGBoost forecasting approaches.
-- Apply feature engineering to financial time-series data.
-- Evaluate forecasts using appropriate error metrics.
-- Examine overfitting, robustness, and the limitations of backtested trading strategies.
-
-**Technologies:** Python, pandas, scikit-learn, time-series analysis
-
-### 5. Electricity Demand Forecasting — South Africa
-*Existing project — include if the repository and results are available*
-
-- Analyse historical electricity demand data spanning more than 20 years.
-- Implement SARIMA and Holt-Winters forecasting methods.
-- Compare model performance using statistical evaluation metrics.
-- Explore the application of time-series analysis to an important South African infrastructure problem.
-
-**Technologies:** Python, pandas, statistical modelling
 
 ## 🎓 Education
 
